@@ -1,0 +1,23 @@
+v {xschem version=3.4.7RC file_version=1.2}
+G {}
+K {type=subcircuit
+format="@name @pinlist @symname"
+template="name=x1"
+}
+V {}
+S {}
+E {}
+L 4 0 -110 0 -90 {}
+L 4 -60 -60 -40 -60 {}
+L 4 70 -70 90 -70 {}
+L 4 0 -30 0 -10 {}
+B 5 -2.5 -112.5 2.5 -107.5 {name=vcc dir=in}
+B 5 -62.5 -62.5 -57.5 -57.5 {name=vin dir=in}
+B 5 87.5 -72.5 92.5 -67.5 {name=vout dir=out}
+B 5 -2.5 -12.5 2.5 -7.5 {name=gnd dir=in}
+P 4 4 -40 -110 -40 -10 80 -70 -40 -110 {}
+T {NOT} 10.5 -76 0 0 0.3 0.3 {}
+T {vcc} 4 -85 1 0 0.2 0.2 {}
+T {vin} -35 -64 0 0 0.2 0.2 {}
+T {vout} 65 -74 0 1 0.2 0.2 {}
+T {gnd} -4 -35 3 0 0.2 0.2 {}

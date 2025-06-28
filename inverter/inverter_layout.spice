@@ -1,0 +1,20 @@
+.include "/home/suriya/sky130A/libs.tech/ngspice/sky130.lib.spice"
+.lib "/home/suriya/sky130A/libs.tech/ngspice/sky130.lib.spice" tt
+
+* SPICE3 file created from /home/suriya/Desktop/chip_design/inverter/inverter_layout.ext - technology: sky130A
+.model sky130_fd_pr__nfet_01v8n level=49 version=3.3.0
+.model shy130_fd_pr__pfet_01v8 level=49 version=3.3.0
+X0 out in vss vss sky130_fd_pr__nfet_01v8 ad=0.44 pd=3 as=0.44 ps=3 w=1.1 l=0.15
+X1 out in vdd vdd sky130_fd_pr__pfet_01v8 ad=0.84 pd=5 as=0.84 ps=5 w=2.1 l=0.15
+C0 vdd vss 2.7722f **FLOATING
+
+v1 vdd vss 1.8
+vin in vss pulse(0 1.8 5n 1n 1n 20n 50n)
+
+.tran 5n 200n
+.control 
+run 
+plot V(vin) V(out)
+
+.endc
+.end
