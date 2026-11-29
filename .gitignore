@@ -1,0 +1,9 @@
+*~
+*.bak
+*.raw
+*.log
+*.out
+*.nodes
+*.sim
+simulation/
+__pycache__/

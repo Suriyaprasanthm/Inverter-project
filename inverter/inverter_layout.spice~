@@ -1,5 +1,0 @@
-* SPICE3 file created from /home/suriya/Desktop/chip_design/inverter/inverter_layout.ext - technology: sky130A
-
-X0 out in vss vss sky130_fd_pr__nfet_01v8 ad=0.44 pd=3 as=0.44 ps=3 w=1.1 l=0.15
-X1 out in vdd vdd sky130_fd_pr__pfet_01v8 ad=0.84 pd=5 as=0.84 ps=5 w=2.1 l=0.15
-C0 vdd vss 2.7722f **FLOATING
